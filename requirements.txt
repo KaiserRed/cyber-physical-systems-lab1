@@ -1,0 +1,7 @@
+numpy
+torch
+ultralytics
+opencv-python
+scikit-learn
+PyYAML
+kagglehub
