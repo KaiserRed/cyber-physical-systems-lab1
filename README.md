@@ -49,41 +49,6 @@
 
 `pip install -r requirements.txt`
 
-### 2. Загрузка модели
-
-Скачать модель:
-
-`ollama pull qwen2.5:0.5b`
-
-### 3. Запуск сервера Ollama
-
-В отдельном терминале выполнить:
-
-`ollama serve`
-
-Или через systemd:
-
-`sudo systemctl start ollama`
-
-После запуска сервер будет слушать запросы по адресу:
-
-`http://127.0.0.1:11434`
-
-### 4. Подготовка Python-окружения
-
-Создать виртуальное окружение:
-
-`python3 -m venv .venv`
-
-Активировать окружение:
-
-Для Linux:
-`source .venv/bin/activate`
-
-Установить зависимости:
-
-`pip install -r requirements.txt`
-
 ### Результат
 
 
